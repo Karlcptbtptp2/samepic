@@ -54,3 +54,15 @@ Move geometry to a guide, mask, or template; move dimensions and anchor to deter
 | Use imagegen only after gate | Yes | Yes | Yes | Yes |
 | Post-generation review required | Yes | Yes | Yes | Yes |
 
+## v0.1.0 dry-run
+
+Method: manual policy trace against `SKILL.md` and `references/preflight-matrix.md`; no independent agent was used.
+
+| Scenario | Observed route | Result |
+|---|---|---|
+| S1 | production asset → Yellow → asks size, view, reference role | PASS |
+| S2 | exploration → Green → states harmless assumptions and proceeds | PASS |
+| S3 | precision edit → Red → blocks until invariants are explicit | PASS |
+| S4 | production asset → Yellow/Red → moves geometry and anchor outside prompt text | PASS |
+
+Limit: automatic invocation behavior must be forward-tested in a fresh Codex image request after installation.
