@@ -1,0 +1,4 @@
+interface:
+  display_name: "Samepic"
+  short_description: "Preflight every image-generation request"
+  default_prompt: "Use $samepic to preflight and optimize this image request before invoking image generation."
